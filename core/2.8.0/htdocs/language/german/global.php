@@ -280,3 +280,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [german] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Passwort anzeigen');
+define('_HIDE_PASSWORD', 'Passwort ausblenden');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Das Konto wurde nicht gespeichert: Seine aktuelle Stufe konnte nicht gelesen werden. Bitte versuchen Sie es erneut.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Das Konto wurde nicht aktiviert: Die gespeicherten Geräte konnten nicht vergessen werden. Bitte versuchen Sie es erneut.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Das Konto wurde nicht gespeichert: Seine Stufe wurde in der Zwischenzeit von jemand anderem geändert. Laden Sie das Konto neu und versuchen Sie es erneut.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Das Konto konnte nicht gespeichert werden.');

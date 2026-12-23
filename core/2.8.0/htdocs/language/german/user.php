@@ -143,3 +143,21 @@ define('_US_DESCRIPTIONMAX', 'Maximale Länge: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Möchten Sie sich wirklich abmelden?');
 
+
+// ---- scaffolded for [german] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Das Passwort enthält ein Zeichen, das nicht verwendet werden kann.');
+define('_US_PWDTOOLONG', 'Das Passwort überschreitet die maximale Länge.');
+define('_US_FORGETDEVICES', 'Gespeicherte Geräte vergessen');
+define('_US_FORGETDEVICES_CONFIRM', 'Soll verhindert werden, dass sich Geräte, die dieses Konto gespeichert haben, automatisch anmelden? Jedes Gerät fragt beim nächsten Mal nach Ihrem Passwort. Sitzungen, die auf anderen Geräten bereits geöffnet sind, bleiben bis zu ihrem Ende bestehen; ändern Sie Ihr Passwort, um auch diese zu beenden.');
+define('_US_FORGETDEVICES_DONE', 'Ihre gespeicherten Geräte wurden vergessen. Jedes Gerät fragt beim nächsten Mal nach Ihrem Passwort.');
+define('_US_FORGETDEVICES_FAILED', 'Ihre gespeicherten Geräte konnten nicht vergessen werden. Bitte versuchen Sie es später erneut.');
+define('_US_REMEMBER_NOT_CLEARED', 'Eine gespeicherte Anmeldung auf diesem Gerät konnte auf dem Server nicht gelöscht werden. Der Inhaber kann sie in seinen Kontoeinstellungen über „Gespeicherte Geräte vergessen“ beenden.');
+define('_US_LOGOUT_UNCONFIRMED', 'Dieses Gerät ist abgemeldet, aber die Website konnte nicht bestätigen, dass die gespeicherte Anmeldung widerrufen wurde. Falls Sie vermuten, dass das Cookie kopiert wurde, verwenden Sie „Gespeicherte Geräte vergessen“ oder ändern Sie Ihr Passwort.');
+define('_US_REMEMBER_NOT_SAVED', 'Sie sind angemeldet, aber dieses Gerät konnte nicht gespeichert werden. Beim nächsten Mal werden Sie nach Ihrem Passwort gefragt.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmaster');
+define('_US_GROUP_USERS', 'Registrierte Benutzer');
+define('_US_GROUP_ANONYMOUS', 'Anonyme Benutzer');
+define('_US_LANGUAGE', 'Sprache');
+define('_US_LANGUAGE_DESC', 'Wählen Sie die Sprache für Ihr Konto.');

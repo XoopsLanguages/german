@@ -88,8 +88,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Private Nachricht');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Menüsystem aktivieren');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Aktivieren Sie das integrierte Menüverwaltungssystem für die Site-Navigation');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Sprachverwaltung aktivieren');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Verwalten Sie die Gebietsschema-Registrierung, Sprachpakete, Statusprüfungen und Übersetzungsüberschreibungen der Website.');
 define('_MI_SYSTEM_BNAME14', 'Sprachumschalter');
-

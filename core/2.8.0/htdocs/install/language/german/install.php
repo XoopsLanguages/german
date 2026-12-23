@@ -211,3 +211,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'Hoppla');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [german] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Passwörter anzeigen');
+define('ADMIN_HIDE_PASSWORDS', 'Passwörter ausblenden');
+define('ERR_PASSWORD_CHARACTER', 'Das Passwort enthält ein Zeichen, das nicht verwendet werden kann.');
+define('TOGGLE_NAVIGATION', 'Navigation umschalten');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'Die XOOPS-Bibliotheken sind in diesem Ordner nicht installiert: vendor/autoload.php oder die XMF-Bibliothek fehlt. Verwenden Sie das Release-Paket, das sie enthält, oder führen Sie "composer install" im Stammverzeichnis des Quellcodes aus.');

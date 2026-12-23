@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'Angemeldet bleiben');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Blockhöhe (Zeilen)');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Der Block 'Wartende Inhalte' ist seit XOOPS 2.5.11 veraltet. Bitte verwenden Sie das Waiting-Modul.");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Sprache');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Sprachanzeige');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Flaggenraster');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Flaggen und Eigenbezeichnungen');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Nur Eigenbezeichnungen');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Auswahlliste');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Spalten (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Flaggenbreite in Pixeln (16–48)');

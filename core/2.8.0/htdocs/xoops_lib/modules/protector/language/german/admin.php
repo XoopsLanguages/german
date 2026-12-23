@@ -12,7 +12,7 @@ define('_AM_TH_AGENT', 'AGENT');
 define('_AM_TH_TYPE', 'Typ');
 define('_AM_TH_DESCRIPTION', 'Beschreibung');
 define('_AM_TH_BADIPS','Unerlaubte IPs<br><br><span style="font-weight:normal;">Eine IP pro Zeile eintragen<br>leer = alle IPs sind erlaubt</span>');
-define('_AM_TH_GROUP1IPS','Erlaubte IPs für Gruppe=1<br><br><span style="font-weight:normal;">Eine IP pro Zeile eintragen<br>192.168. bedeutet 192.168.*<br>leer = alle IPs sind erlaubt</span>');
+define('_AM_TH_GROUP1IPS','Erlaubte IPs für Gruppe=1<br><br><span style="font-weight:normal;">Geben Sie pro Zeile eine Adresse oder ein Präfix ein. Präfixe enden mit einem Punkt oder Doppelpunkt (192.168. oder 2001:db8:).<br>Schließen Sie Ihre aktuelle IP ein oder lassen Sie das Feld leer, um alle IPs zuzulassen.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Log komprimieren');
 define('_AM_BUTTON_COMPACTLOG', 'Jetzt komprimieren!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Duplikate (IP,Typ) werden entfernt');
@@ -76,3 +76,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Letzte Stunde');
 
 //2.7.1 backfilled translations
 define('_AM_TH_IP', 'IP');
+
+// ---- scaffolded for [german] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Keine der beiden Listen wurde gespeichert. Geben Sie gültige Adressen oder Präfixe für Gruppe 1 ein, die Ihre aktuelle IP einschließen, oder lassen Sie das Feld leer, um alle IPs zuzulassen.');

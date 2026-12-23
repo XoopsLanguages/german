@@ -37,3 +37,6 @@ define('_CONTINUE', 'Weiter');
 define('XOOPS_ERROR_ENCOUNTERED', 'Fehler');
 define('XOOPS_ERROR_SEE_BELOW', 'Siehe unten für Details.');
 define('_FILE_ACCESS_ERROR', 'Datei %s konnte nicht geöffnet werden');
+
+// ---- scaffolded for [german] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Navigation umschalten');

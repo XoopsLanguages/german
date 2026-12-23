@@ -69,3 +69,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Werkzeugleiste');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Anzeigeoptionen für Kommentare');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Blockbearbeitung');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Diesen Block bearbeiten');
+define('THEME_TOOLBAR_SETTINGS', 'Einstellungen');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Systemsteuerung');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Systemkonfiguration');
+define('THEME_TOOLBAR_PREFERENCES', 'Einstellungen');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Systemmodul');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Allgemeine Einstellungen');
+define('THEME_TOOLBAR_MENUS', 'Menüs');
+define('THEME_TOOLBAR_LANGUAGES', 'Sprachen');
+define('THEME_TOOLBAR_TOOLS', 'Werkzeuge');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Systemoptionen');
+define('THEME_TOOLBAR_MODULES', 'Module');
+define('THEME_TOOLBAR_BLOCKS', 'Blöcke');
+define('THEME_TOOLBAR_TEMPLATES', 'Templates');
+define('THEME_TOOLBAR_MAINTENANCE', 'Wartung');
+define('THEME_TOOLBAR_DEBUGMODE', 'Debug-Modus');
+define('THEME_TOOLBAR_THIS_MODULE', 'Dieses Modul');
+define('THEME_TOOLBAR_USER_TOOLS', 'Benutzer');
+define('THEME_TOOLBAR_USERS', 'Benutzer');
+define('THEME_TOOLBAR_GROUPS', 'Gruppen');
+define('THEME_TOOLBAR_RANKS', 'Ränge');
+define('THEME_TOOLBAR_FIND', 'Suchen');
+define('THEME_TOOLBAR_MAIL', 'E-Mail');
+define('THEME_TOOLBAR_COMMENTS', 'Kommentare');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Bild');
+define('THEME_TOOLBAR_IMAGES', 'Bilder');
+define('THEME_TOOLBAR_AVATARS', 'Avatare');
+define('THEME_TOOLBAR_SMILIES', 'Smilies');
+define('THEME_TOOLBAR_BANNERS', 'Banner');

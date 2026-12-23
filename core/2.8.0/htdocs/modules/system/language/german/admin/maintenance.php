@@ -62,3 +62,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'Datensatz/Datensätze');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>Sie können eine einfache Wartung Ihrer XOOPS-Installation durchführen: Cache und Sitzungstabelle leeren sowie Wartung Ihrer Tabellen durchführen</li>
 </ul>');
+
+// ---- scaffolded for [german] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Das Dump-Verzeichnis konnte nicht erstellt oder geschützt werden, daher wurde kein Dump geschrieben.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Der Dump wurde geschrieben, aber seine Berechtigungen konnten nicht auf den Besitzer beschränkt werden (0600). Prüfen Sie die Datei, bevor Sie sie auf dem Server belassen.');

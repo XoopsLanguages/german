@@ -59,3 +59,8 @@ define('_BANNERS_NO_ID', 'Keine gültige ID erkannt');
 define('_BANNERS_NO_FLASH', 'Entschuldigung, Flash-Dateien (.swf) werden nicht mehr unterstützt. Bitte verwenden Sie ein modernes Videoformat.');
 
 
+
+// ---- scaffolded for [german] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Aus dem Banner-Kundenbereich abmelden?');
+define('_BANNERS_LOGGED_OUT', 'Sie wurden aus dem Banner-Kundenbereich abgemeldet.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Die Statistik für Banner %d an die E-Mail-Adresse Ihres Kontos senden?');
