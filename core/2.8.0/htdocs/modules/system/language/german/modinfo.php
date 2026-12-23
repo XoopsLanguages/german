@@ -91,4 +91,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Aktivieren Sie das integrierte Menüverw
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Sprachverwaltung aktivieren');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Verwalten Sie die Gebietsschema-Registrierung, Sprachpakete, Statusprüfungen und Übersetzungsüberschreibungen der Website.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'In der Sprache des Browsers starten');
 define('_MI_SYSTEM_BNAME14', 'Sprachumschalter');
