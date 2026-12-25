@@ -1,0 +1,71 @@
+# Turns corrections that a XOOPS site sends (System > Languages > Translate > Send corrections)
+# into a pull request. A person always decides. The text of the issue is untrusted: it is only
+# read from a file, as JSON, and never becomes part of a command.
+#
+# Only a new issue starts this job. A later edit of the issue cannot change a pull request that
+# somebody has already read.
+
+name: Corrections
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  corrections:
+    if: ${{ contains(github.event.issue.body, 'xoops-translation-corrections') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE: ${{ github.event.issue.number }}
+
+    steps:
+      - name: Check out the language pack
+        uses: actions/checkout@v6
+
+      - name: Check out the English reference
+        uses: actions/checkout@v6
+        with:
+          repository: XoopsLanguages/english-Reference
+          ref: master
+          path: .reference
+          persist-credentials: false
+
+      - name: Check the corrections
+        id: check
+        run: |
+          jq -r '.issue.body // ""' "$GITHUB_EVENT_PATH" > "$RUNNER_TEMP/message.txt"
+          code=0
+          php .reference/tools/apply_corrections.php .reference . "$RUNNER_TEMP/message.txt" "$RUNNER_TEMP/report.md" || code=$?
+          [ "$code" -le 1 ] || exit "$code"
+          rm -rf .reference
+          if [ "$code" -eq 0 ] && [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open the pull request
+        if: ${{ steps.check.outputs.changed == 'true' }}
+        run: |
+          branch="corrections/issue-$ISSUE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git add -A
+          git commit -q -m "Corrections from issue #$ISSUE"
+          git push -q origin "$branch"
+          { echo "Closes #$ISSUE"; echo; cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/pull.md"
+          url=$(gh pr create --base "$GITHUB_REF_NAME" --head "$branch" --title "Corrections from issue #$ISSUE" --body-file "$RUNNER_TEMP/pull.md")
+          { echo "Thank you! These corrections are waiting for a volunteer to check them: $url"; echo; cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/answer.md"
+          gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/answer.md"
+
+      - name: Say why nothing changed
+        if: ${{ steps.check.outputs.changed != 'true' }}
+        run: |
+          { echo "Thank you! These corrections did not change the language pack."; echo; cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/answer.md"
+          gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/answer.md"
