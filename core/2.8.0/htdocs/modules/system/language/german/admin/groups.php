@@ -33,3 +33,6 @@ define('_AM_SYSTEM_GROUPS_NB_USERS_BY_GROUPS_USERS', '%s Benutzer');
 define('_AM_SYSTEM_GROUPS_SUREDEL', 'Sind Sie sicher, dass Sie diese Gruppe löschen möchten?');
 define('_AM_SYSTEM_GROUPS_SYSTEMRIGHTS', 'Systemadministrationsrechte');
 define('_AM_SYSTEM_GROUPS_DBUPDATED', _AM_SYSTEM_DBUPDATED);
+
+define('_AM_SYSTEM_GROUPS_TRANSLATERIGHTS', 'Zu übersetzende Sprachen');
+define('_AM_SYSTEM_GROUPS_TRANSLATERIGHTS_DESC', 'Mitglieder dieser Gruppe können die Texte dieser Sprachen auf dieser Website korrigieren. Zur Administration erhalten sie keinen Zugang.');

@@ -86,13 +86,13 @@
       "coverage": 100.0,
       "provided": 2936,
       "required": 2936,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "download": "https://github.com/XoopsLanguages/german/releases/download/latest/german-core-2.8.0.zip",
       "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/german/master/manifest.json",
       "compatible_versions": [
         "2.8.0-Alpha1"
       ],
-      "revision": 3
+      "revision": 4
     }
   },
   "modules": {},
