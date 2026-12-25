@@ -30,7 +30,7 @@ define('_AM_SYSTEM_SNAPSHOT_L_TAB_SHARE', 'Teilen');
 define('_AM_SYSTEM_SNAPSHOT_L_TAB_COMPARE', 'Vergleichen');
 define('_AM_SYSTEM_SNAPSHOT_L_ATTENTION', 'Braucht Aufmerksamkeit');
 define('_AM_SYSTEM_SNAPSHOT_L_ALL_CLEAR', 'Nichts braucht Aufmerksamkeit.');
-define('_AM_SYSTEM_SNAPSHOT_L_MORE', 'weitere unter Befunde');
+define('_AM_SYSTEM_SNAPSHOT_L_MORE', 'weitere bei den Befunden');
 define('_AM_SYSTEM_SNAPSHOT_L_WHY', 'Warum das wichtig ist');
 define('_AM_SYSTEM_SNAPSHOT_L_OPEN', 'Öffnen');
 define('_AM_SYSTEM_SNAPSHOT_L_NOT_EXPORTED', 'nur am Bildschirm, nicht exportiert');
