@@ -27,7 +27,7 @@ define('_US_ACTFAILD', 'Aktivierung fehlgeschlagen!');
 
 // register.php
 define('_US_USERREG', 'Benutzerregistrierung');
-define('_US_NICKNAME', 'Benutzername');
+define('_US_NICKNAME', 'Mitgliedsname (Test)');
 define('_US_EMAIL', 'E-Mail');
 define('_US_ALLOWVIEWEMAIL', 'Meine E-Mail-Adresse darf von anderen Benutzern gesehen werden');
 define('_US_WEBSITE', 'Webseite');
