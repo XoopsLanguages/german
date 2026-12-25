@@ -42,7 +42,7 @@ define('_MI_SYSTEM_PREFERENCE_BREAK_GENERAL', 'Allgemeine Einstellungen');
 define('_MI_SYSTEM_PREFERENCE_TIPS', 'Online-Hilfe?');
 define('_MI_SYSTEM_PREFERENCE_TIPS_DSC', 'Dies bietet Ihnen Tipps und Online-Hilfe');
 define('_MI_SYSTEM_PREFERENCE_ICONS', 'Symbole');
-define('_MI_SYSTEM_PREFERENCE_BREADCRUMB', 'Brotkrümel');
+define('_MI_SYSTEM_PREFERENCE_BREADCRUMB', 'Brotkrumennavigation');
 define('_MI_SYSTEM_PREFERENCE_BREAK_ACTIVE', 'Aktiver Abschnitt');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_AVATARS', 'Aktive Avatare');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_BANNERS', 'Aktive Banner');
@@ -93,3 +93,7 @@ define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Sprachverwaltung aktivieren');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Verwalten Sie die Gebietsschema-Registrierung, Sprachpakete, Statusprüfungen und Übersetzungsüberschreibungen der Website.');
 define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'In der Sprache des Browsers starten');
 define('_MI_SYSTEM_BNAME14', 'Sprachumschalter');
+
+define('_MI_SYSTEM_PREFERENCE_ACTIVE_SNAPSHOT', 'Support Snapshot aktivieren');
+define('_MI_SYSTEM_PREFERENCE_ACTIVE_SNAPSHOT_DESC', 'Den nur lesenden Website-Bericht unter Systemeinstellungen anzeigen. Die Warnungen im Bedienfeld hängen nicht von dieser Einstellung ab.');
+define('_MI_SYSTEM_PREFERENCE_TRANSLATORS_SEND', 'Übersetzer dürfen Korrekturen an XOOPS senden');

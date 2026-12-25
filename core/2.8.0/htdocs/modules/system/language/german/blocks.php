@@ -58,3 +58,5 @@ define('_MB_SYSTEM_LANGUAGE_NAMES', 'Nur Eigenbezeichnungen');
 define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Auswahlliste');
 define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Spalten (1–12)');
 define('_MB_SYSTEM_LANGUAGE_SIZE', 'Flaggenbreite in Pixeln (16–48)');
+
+define('_MB_SYSTEM_TRANSLATE', 'Übersetzen');
