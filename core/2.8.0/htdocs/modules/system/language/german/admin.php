@@ -38,7 +38,7 @@ define('_AM_SYSTEM_BANS_DESC', 'Verwalten Sie die Werbebanner-Funktion von XOOPS
 define('_AM_SYSTEM_BLOCKS', 'Blöcke');
 define('_AM_SYSTEM_BLOCKS_DESC', 'Blöcke können Modulinhalte auf jeder Seite anzeigen. Verwalten Sie Blöcke hier.');
 define('_AM_SYSTEM_MODULES', 'Module');
-define('_AM_SYSTEM_MODULES_DESC', 'Installieren und deinstallieren XOOPS-Module.');
+define('_AM_SYSTEM_MODULES_DESC', 'XOOPS-Module installieren und deinstallieren.');
 define('_AM_SYSTEM_SMLS', 'Smileys');
 define('_AM_SYSTEM_SMLS_DESC', 'Blenden Sie benutzerdefinierte Smilies ein/aus, ändern Sie sie oder fügen Sie neue hinzu, die in Beiträgen und Kommentaren verwendet werden können.');
 define('_AM_SYSTEM_RANK', 'Benutzerränge');
