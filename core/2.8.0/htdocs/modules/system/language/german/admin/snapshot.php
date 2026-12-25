@@ -13,7 +13,7 @@
 
 // Labels of the page
 define('_AM_SYSTEM_SNAPSHOT_L_TITLE', 'Systemübersicht');
-define('_AM_SYSTEM_SNAPSHOT_L_INTRO', 'Ein Bericht, der nur liest. Nichts auf dieser Seite ändert eine Einstellung oder kontaktiert einen anderen Server.');
+define('_AM_SYSTEM_SNAPSHOT_L_INTRO', 'Ein schreibgeschützter Bericht. Nichts auf dieser Seite ändert eine Einstellung oder kontaktiert einen anderen Server.');
 define('_AM_SYSTEM_SNAPSHOT_L_COPY_REPORT', 'Bericht kopieren');
 define('_AM_SYSTEM_SNAPSHOT_L_RUN_AGAIN', 'Erneut ausführen');
 define('_AM_SYSTEM_SNAPSHOT_L_CRITICAL', 'Kritisch');
